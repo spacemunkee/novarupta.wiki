@@ -1,5 +1,3 @@
-# Cabal Games Playbook
-
 ## Description
 
 This document describes how we work. It contains tools we use, coding standards, style guides, and best practices. As the work evolves, so to will this document.
