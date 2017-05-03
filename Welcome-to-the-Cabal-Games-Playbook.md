@@ -25,7 +25,7 @@ Naming will use single letter prefixes followed by an underscore. There are two 
 |ts_ |Tileset|
 |r_ |Room |
 
-** Other **
+**Other Items Of Note**
 
 Variable names and functions follow snake case.
 ```
