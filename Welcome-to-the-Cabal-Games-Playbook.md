@@ -95,4 +95,4 @@ git push origin master
 git branch -d make-character-move
 ```
 
-**Note: ** There are advanced techniques not currently used such as forking and using a Pull Request model, rebasing, etc... We won't move to these models unless we run into problems.
+**Note:** There are advanced techniques not currently used such as forking and using a Pull Request model, rebasing, etc... We won't move to these models unless we run into problems.
