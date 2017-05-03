@@ -2,6 +2,20 @@
 
 This document describes how we work. It contains tools we use, coding standards, style guides, and best practices. As the work evolves, so to will this document.
 
+## Method
+
+The method we use is based on this **[excellent](https://gamedevelopment.tutsplus.com/articles/1gam-how-to-succeed-at-making-one-game-a-month--gamedev-3695)** article by [@McFunkypants](https://twitter.com/McFunkypants)
+
+## Style Guide
+
+### Coding Standards
+
+We've decided to use the standards set forth by the community and the YYG team (slightly modified).
+
+|Standard  |Description                                              |
+|----------|---------------------------------------------------------|
+|single letter prefixes followed by underscores for objects |```o_```|
+
 ## Tools
 
 ### GameMaker Studio 2
