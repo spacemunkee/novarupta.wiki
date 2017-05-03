@@ -36,7 +36,7 @@ Opening brackets are placed on the same line as the statement.
 if(this == that) {
   // do something
 }
-``
+```
 ## Tools
 
 ### GameMaker Studio 2
