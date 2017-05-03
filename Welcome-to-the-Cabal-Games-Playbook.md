@@ -12,10 +12,31 @@ The method we use is based on this **[excellent](https://gamedevelopment.tutsplu
 
 We've decided to use the standards set forth by the community and the YYG team (slightly modified).
 
-|Standard  |Description                                              |
-|----------|---------------------------------------------------------|
-|single letter prefixes followed by underscores for objects |```o_```|
+**Naming Conventions**
 
+Naming will use single letter prefixes followed by an underscore. There are two exceptions. Tilesets use two letters and scripts don't have a prefix. They are simply named for the function. 
+
+|Prefix |Type |
+|----------|------------|
+|o_ |Objects |
+|s_ |Sprites |
+|a_ |Audio|
+|f_ |Fonts|
+|ts_ |Tileset|
+|r_ |Room |
+
+** Other **
+
+Variable names and functions follow snake case.
+```
+variable_name
+```
+Opening brackets are placed on the same line as the statement.
+```
+if(this == that) {
+  // do something
+}
+``
 ## Tools
 
 ### GameMaker Studio 2
