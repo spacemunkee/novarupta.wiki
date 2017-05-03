@@ -16,3 +16,7 @@ Trello is used to manage the work that needs to be completed. Any task that need
 * **Todo** - Contains tasks that have been agreed upon for the current iteration. The team will discuss what is wanted in the next iteration. The features that make up that iteration are then moved from the Backlog to the Todo lane.
 * **Doing** - This is what is currently being worked on. When moved from the Todo lane to the Doing lane, the team member must assign themselves if they are not already assigned so that responsible parties can be tracked.
 * **Done** - Once tested and the feature is merged into the base code on the github repository, the card can be moved into the Done lane.
+
+The Trello board can be found [here](https://trello.com/b/f0wrpnAz/novarupta).
+
+### Github
