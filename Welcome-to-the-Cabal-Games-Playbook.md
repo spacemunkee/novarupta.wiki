@@ -4,7 +4,7 @@ This document describes how we work. It contains tools we use, coding standards,
 
 ## Method
 
-The method we use is based on this **[excellent](https://gamedevelopment.tutsplus.com/articles/1gam-how-to-succeed-at-making-one-game-a-month--gamedev-3695)** article by [@McFunkypants](https://twitter.com/McFunkypants)
+The method we use is based on this **[excellent](https://gamedevelopment.tutsplus.com/articles/1gam-how-to-succeed-at-making-one-game-a-month--gamedev-3695)** article by [@McFunkypants](https://twitter.com/McFunkypants). **Please read the article in its entirety.
 
 ## Style Guide
 
