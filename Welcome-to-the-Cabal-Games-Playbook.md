@@ -20,3 +20,34 @@ Trello is used to manage the work that needs to be completed. Any task that need
 The Trello board can be found [here](https://trello.com/b/f0wrpnAz/novarupta).
 
 ### Github
+
+Github is used to host the git repository for version control. Below is the workflow for git.
+
+The first thing you must do is clone the repo.
+
+```git clone https://github.com/spacemunkee/novarupta.git```
+
+Once that is completed, updates should follow these steps:
+
+1. Make sure you have the latest.
+```git pull origin master```
+2. Create a feature branch.
+```git checkout -b make-character-move```
+3. Make changes and commit. Remember to put a meaningful commit message. See this [example](https://robots.thoughtbot.com/5-useful-tips-for-a-better-commit-message). Especially #3. Also, remember to commit to your local branch often.
+4. After committing your final feature commit, you'll want to make sure you have the latest from the repo again. Switch back to master, pull down latest, then switch back to your feature branch and merge it in. You'll then want to switch back to master and merge it the other way. This may seem redundant, but trust me, you want to do it in this order. If you hose up a merge, you want it to be on a feature branch and not on master. Another option is to branch off of the feature branch into a merge branch. That is up to the developer.
+```
+git checkout master
+git pull origin master
+(assuming there were changes...)
+git checkout make-character-move
+git merge master
+(assuming merge went well...)
+git checkout master
+git merge make-character-move
+```
+5. You're now free to push your changes into the repo.
+```git push origin master```
+6. If everything is merged correctly, you can now delete the old feature branch before starting the new.
+```git branch -d make-character-move```
+
+**Note: ** There are advanced techniques not currently used such as forking and using a Pull Request model, rebasing, etc... We won't move to these models unless we run into problems.
